@@ -99,19 +99,65 @@ The workout workflow maintains exercise settings, current repetition and set inf
 | Git and GitHub | Version control and collaborative development |
 | GitHub Pages | Public project documentation and weekly reports |
 
+
 ## Getting Started
 
-### Requirements
+### Prerequisites
 
-- Python 3.10 or newer (project development environment)
-- A computer with a compatible webcam
-- OpenCV, MediaPipe, and the AprilTag detection library used by the application
-- Dumbbells with the configured AprilTag labels for automatic weight detection
-- Adequate lighting and a clear camera view of the user's upper body
+- Python 3.10 or later
+- A functional webcam
+- Dumbbells with corresponding AprilTag markers
+- Required Python dependencies
 
-### Installation and Usage
+### Installation
 
-The final application source code, exact dependency versions, installation commands, entry point, and any account/database initialization instructions will be added to this repository alongside the complete application. The project website is currently available for reviewing the development process and requirements.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/AyineS/LiftLens.git
+   cd LiftLens
+   ```
+
+2. Create a virtual environment:
+
+   ```bash
+   python -m venv .venv
+   ```
+
+3. Activate the virtual environment:
+
+   **Windows:**
+
+   ```bash
+   .venv\Scripts\activate
+   ```
+
+   **Linux/macOS:**
+
+   ```bash
+   source .venv/bin/activate
+   ```
+
+4. Install the required dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+### Running the Application
+
+Launch LiftLens from the root directory of the repository:
+
+```bash
+python LiftLens.py
+```
+
+Ensure that the webcam is connected and accessible before
+starting a workout.
+
+The application uses `LiftLens.py` as its main entry point.
+All supporting files and directories must remain in their
+original locations for proper functionality.
 
 ## Testing and Validation
 
